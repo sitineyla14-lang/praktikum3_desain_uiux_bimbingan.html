@@ -1,0 +1,246 @@
+#Layout2 index.html
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Web Profile</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Bingkai utama halaman seperti di mockup */
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background-color: #fff;
+            border: 2px solid #333;
+            padding: 25px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Bagian Atas / Header (Foto & Biodata) */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border: 2px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #eee;
+            font-size: 12px;
+            color: #666;
+        }
+
+        .profile-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .biodata {
+            flex: 1;
+            margin-left: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .biodata h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .categories {
+            width: 150px;
+            font-size: 12px;
+            text-align: right;
+            line-height: 1.4;
+        }
+
+        .categories h4 {
+            text-decoration: underline;
+            margin-bottom: 5px;
+        }
+
+        /* Bagian Utama (Deskripsi) */
+        main {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        main p {
+            margin-bottom: 15px;
+        }
+
+        /* Bagian Bawah (Multimedia & Download) */
+        footer {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr 1fr;
+            gap: 15px;
+            border-top: 1px dashed #ccc;
+            padding-top: 20px;
+        }
+
+        .video-box video {
+            width: 100%;
+            border: 1px solid #333;
+            background: #000;
+        }
+
+        .photo-collection {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .photo-item {
+            border: 2px solid #333;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #eee;
+            font-size: 18px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .attachments {
+            border: 1px solid #333;
+            padding: 10px;
+            font-size: 12px;
+            position: relative;
+        }
+
+        .attachments-title {
+            position: absolute;
+            top: -10px;
+            left: 10px;
+            background: #fff;
+            padding: 0 5px;
+            font-weight: bold;
+        }
+
+        .attachments ul {
+            list-style: none;
+            margin-top: 5px;
+        }
+
+        .attachments li {
+            margin-bottom: 8px;
+        }
+
+        .attachments a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .attachments a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- a & b. Foto Diri dan Biodata Lengkap -->
+        <header>
+            <div class="profile-photo">
+                <!-- Ganti 'foto-anda.jpg' dengan file foto asli Anda -->
+                <img src="/layout 2/foto diri.jpg" alt="Foto Diri">
+            </div>
+            
+            <div class="biodata">
+                <h1>Siti naelatul yasroh</h1>
+                <p><strong>Alamat:</strong>
+                Kampung Maseng, Rt03/08, Kec.Cijeruk, Des.Warungmenteng, Kab.Bogor Kode Pos 16740</p>
+                <p><strong>Email:</strong> <a href="mailto:emailanda@domain.com">sitinaelatul.yasroh@gmail.com</a></p>
+                <p><strong>Telephone:</strong> 085693431403</p>
+            </div>
+
+            <div class="categories">
+                <h4>Categories</h4>
+                <p>Kategori 1</p>
+                <p>Kategori 2</p>
+                <p>Kategori 3</p>
+            </div>
+        </header>
+
+        <!-- c. Paragraph Deskripsi Diri (2 Paragraph) -->
+        <main>
+            <p>
+                Tuliskan paragraf pertama deskripsi diri Anda di sini. Jelaskan latar belakang pendidikan, 
+                keahlian utama, atau ketertarikan Anda di bidang teknologi atau pembuatan website. Pastikan 
+                paragraf ini menceritakan profile singkat Anda secara profesional dan menarik.
+            </p>
+            <p>
+                Tuliskan paragraf kedua di sini. Anda bisa menceritakan tentang proyek yang pernah Anda buat, 
+                tujuan karier masa depan, atau hobi yang relevan. Usahakan tulisan tetap ringkas namun padat 
+                informasi sesuai dengan instruksi pada soal.
+            </p>
+        </main>
+
+        <!-- d & e. Konten Multimedia dan Link Download File -->
+        <footer>
+            <!-- Konten Video -->
+            <div class="video-box">
+                <!-- Ganti 'video-anda.mp4' dengan file video asli Anda -->
+                <video controls>
+                    <source src="/dokumen/video.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+
+            <!-- Koleksi Foto -->
+            <div class="photo-collection">
+                <div class="photo-item"><img src="foto1.jpg" alt="X"></div>
+                <div class="photo-item"><img src="foto2.jpg" alt="X"></div>
+                <div class="photo-item"><img src="foto3.jpg" alt="X"></div>
+                <div class="photo-item"><img src="foto4.jpg" alt="X"></div>
+            </div>
+
+            <!-- Link Download File -->
+            <div class="attachments">
+                <span class="attachments-title">Attachments</span>
+                <ul>
+                    <!-- Ganti 'cv.pdf' dll dengan file asli Anda yang ingin di-download -->
+                    <li>📄 <a href="/praktikum1" download>Dokumen 1</a></li>
+                    <li>📄 <a href="/praktikum2" download>Dokumen 2</a></li>
+                    <li>📄 <a href="portfolio.pdf" download>File Portfolio Kerja.pdf</a></li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
